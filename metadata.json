@@ -1,0 +1,6 @@
+{
+  "name": "CargoExtract AI Grid Pro",
+  "description": "フォワーダー・国際物流プロ専用のAI貨物明細抽出＆容積重量見積グリッド。パッキングリスト画像・テキストからL/W/H/重量/個数を自動算出し、Air/Oceanチャージャブルウェイトやコンテナ試算、Excel/TSV出力をサポートします。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

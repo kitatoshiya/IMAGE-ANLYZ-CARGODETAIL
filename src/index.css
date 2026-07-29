@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @media print {
+    body {
+      background-color: white !important;
+      color: black !important;
+    }
+    header, .no-print {
+      display: none !important;
+    }
+    .printable-area {
+      background: white !important;
+      color: black !important;
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+    .printable-area input, .printable-area select, .printable-area textarea {
+      border: 1px solid #ccc !important;
+      background: #f9f9f9 !important;
+      color: black !important;
+    }
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
